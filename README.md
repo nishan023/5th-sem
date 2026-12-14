@@ -44,3 +44,9 @@ Contributions are welcome! If you have solutions for any labs that are not alrea
 ## License
 
 This repository is licensed under the [MIT License](./LICENSE).
+
+
+
+
+
+hello nigga , i am pd.
